@@ -1,0 +1,10 @@
+com\inventario\cache\CacheProduct.class
+com\inventario\messaging\Productor.class
+com\inventario\model\Venta.class
+com\mycompany\inventarioapp\InventarioApp.class
+com\inventario\model\Compra.class
+conexion\Conexion.class
+conexion\Main.class
+com\inventario\messaging\Consumidor.class
+com\inventario\app\Main.class
+com\inventario\model\Transaccion.class
